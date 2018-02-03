@@ -41,4 +41,7 @@ Answering questions: what why how. Importantly: **you're telling a story**
 ### Good
 ### Bad
 
+## Lumarca Documentation
+1. create google drive folder
+2. 
 # Resources
