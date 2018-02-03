@@ -50,6 +50,8 @@ Answer these questions in the documentation
 - [Follower by Lauren Mccarthy](http://lauren-mccarthy.com/Follower)
 - [Eve Weinberg](http://neveroddoreven.tv/filter/Interactive/SuperHero)
 - [Joaquin Kunkel](http://projects.joaquinkunkel.com/asocial)
+- [Gabor Csapo](http://gaborcsapo.com/)
+- [Harshini Karanuatne]
 
 **Code**
 - [Scott Garner - p5 video](https://github.com/scottgarner/p5.js-video)
